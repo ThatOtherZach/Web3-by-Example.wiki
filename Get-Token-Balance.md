@@ -44,7 +44,7 @@ Almost all tokens on the Ethereum blockchain use this standard so that we can qu
 web3.eth.call({
     to: contractAddr, 
     data: contractData  
-}, function(err, result) {
+    }, function(err, result) {
 	if (result) { 
 		var tokens = web3.utils.toBN(result).toString(); 
 		console.log('Tokens Owned: ' + web3.utils.fromWei(tokens, 'ether'));
