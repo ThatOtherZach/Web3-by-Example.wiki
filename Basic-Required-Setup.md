@@ -21,7 +21,7 @@ You would have to tell Geth the rpc port to use as well as the ip address. Howev
 web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-API-TOKEN-HERE'));
 ```
 
-The reasoning is simply its easier than using our own node. Some Web3 functions can't work without a full node, notably ```eth.getTransaction``` which if you tried to run using a light (spv) client you'd get a null response. So for ease of use and simplicity, Infura is the way to go.
+The reasoning is simply its easier than using our own node. Some Web3 functions can't work without a full node, notably ```eth.getTransaction``` which if you tried to run using a light client (spv) you'd get a null response. So for ease of use and simplicity, Infura is the way to go.
 
 Now this setup works fine for just playing around, if you intend on building an full app I'd suggest you learn how to maintain a node yourself as Infura does have limitations on calls and depending on how active your app is you may get cut off if you exceed that limit.
 
