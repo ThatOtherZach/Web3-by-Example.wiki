@@ -1,5 +1,3 @@
-# Basic Required Setup
-
 For each script you run you should have the following at the top. Keep in mind this is how you would set up your script if you are using Node.js. For more information about other setups, read [the official documentation](http://web3js.readthedocs.io/en/1.0/web3.html).
 
 ## Require the Web3 Module
