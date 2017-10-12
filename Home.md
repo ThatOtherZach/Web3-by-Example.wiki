@@ -10,7 +10,7 @@ I used a Ubuntu server to test these, you will need either a similiar setup or y
 - Web3 Module (1.0.0)
 - *OPTIONAL* Geth (1.7.1 or the latest version)
 
-It is also a fantastic idea to have the Web3 documentation open so you can get more information on functions and other things that may be useful; you can find that here: http://web3js.readthedocs.io/en/1.0/getting-started
+It is also a fantastic idea to have the Web3 documentation open so you can get more information on functions and other things that may be useful; you can find that here: http://web3js.readthedocs.io/en/1.0/getting-started.
 
 ## Running Scripts
 I'm going to assume you know at least the basics of what Ethereum is and what terms like Address, transaction hash/ID, and tokens means. If not, you may want to read up on that before anything else. I've left place holder text in place of where you will need real Ethereum value; you can either use your own or just grab a random one from a block explorer like [etherscan.io](http://etherscan.io/).
