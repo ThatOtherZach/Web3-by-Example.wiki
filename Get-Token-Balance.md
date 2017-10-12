@@ -31,13 +31,14 @@ You can easily find the token contract address on a blockchain explorer like [Et
 ```javascript
 var tknAddress = (addr).substring(2);
 
-// '0x70a08231' is the contract 'balanceOf()' ERC20 token function in hex. A zero buffer is required and then we add the previously defined address with tokens
 var contractData = ('0x70a08231000000000000000000000000' + tknAddress);
 ```
 
 Now things get interesting... First we want to remove the "0x" from the ```tknAddress```. We do this because that identifier is not necessary for completing the call to the contract. Now we define the ```ContractData```, which is composed of the function of the contract we want to call in hex, a zero buffer, and the now shortened ```tknAddress```.
 
-Back to our example for a second, because Bob was a good developer he made his token contract according to the [ERC20 Token Standard](https://theethereum.wiki/w/index.php/ERC20_Token_Standard), which means that he used "balanceOf()" as the function that will get the balance of the address. Almost all tokens on the Ethereum blockchain use this standard so that we can query them easily without having to read their own documentation for interacting with their token contract(s). When we want to make calls we have to use hex values, not plain text so that is why "balanceOf()" becomes "0x70a08231".
+Back to our example for a second, because Bob was a good developer he made his token contract according to the [ERC20 Token Standard](https://theethereum.wiki/w/index.php/ERC20_Token_Standard), which means that he used "balanceOf()" as the function that will get the balance of the address.
+
+Almost all tokens on the Ethereum blockchain use this standard so that we can query them easily without having to read their own documentation for interacting with their token contract(s). But why do we turn "balanceOf()" into hex value? When we want to make calls we have to use hex values, not plain text which is why "balanceOf()" becomes "0x70a08231".
 
 ```javascript
 web3.eth.call({
@@ -54,11 +55,12 @@ web3.eth.call({
 });
 ```
 
-Ok now we need to build the call to the contract. So we start with the Web3 function ```eth.call``` which requires two things, who (to) and data (what). The to is the token contract address previously stated as ```contractAddr```. The what is the hex value of balanceOf(), a zero buffer, and the address we want to search within that contract.
+Ok now we need to build the call to the contract. So we start with the Web3 function ```eth.call``` which requires two things, who (to) and data (what). The "to" is the token contract address previously stated as ```contractAddr```. The "what" is the hex value of balanceOf(), with a zero buffer and the address we want to search within that contract.
 
 That will return likely either an error, or a result. The result is however a big number and javascript hates those, so we use the Web3 function ```utils.toBN``` to convert that into something usable, then use ```.toString``` to clean it up some more. The resulting number is in Wei, which is too big (19 decimal places) for us humans to read, so as a final step we just convert that to Ether using ```utils.fromWei```. 
 
 If all is fine and dandy it should show up in the console like this:
+
 ```
 Getting contract tokens balance.....
 Address: YOUR-ADDRESS-WITH-TOKENS
