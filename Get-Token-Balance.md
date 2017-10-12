@@ -1,4 +1,3 @@
-# Get Token Balance
 A script that gets the token balance of an address using the address and the token contract address, then shows the result in the console.
 
 **Note:** This script will only get the tokens from the contract we specify, be sure your queried address has tokens from the contract you specify.
