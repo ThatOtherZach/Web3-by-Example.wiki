@@ -78,11 +78,11 @@ I left this in there as it helps to see what the transaction looks like before y
 
 ```javascript
 var tx = new Tx(rawTx);
-tx.sign(privateKey); // Here we sign the transaction with the private key
+tx.sign(privateKey);
 
-var serializedTx = tx.serialize(); // Clean things up a bit
+var serializedTx = tx.serialize();
 
-console.log(serializedTx.toString('hex')); // Log the resulting raw transaction hex for debugging if it fails to send
+console.log(serializedTx.toString('hex'));
 
 web3.eth.sendSignedTransaction('0x' + serializedTx.toString('hex')).on('receipt', console.log);
 ``` 
