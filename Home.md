@@ -8,6 +8,7 @@ I used a Ubuntu server to test these, you will need either a similiar setup or y
 
 - Node.js (8.7.0)
 - Web3 Module (1.0.0)
+- ethereumjs-tx (1.3.3), required for [Send Ether Transaction](https://github.com/TXTCLASS/Web3byExample/wiki/Send-Ether-Transaction)
 - *OPTIONAL* Geth (1.7.1 or the latest version)
 
 It is also a fantastic idea to have the Web3 documentation open so you can get more information on functions and other things that may be useful; you can find that here: http://web3js.readthedocs.io/en/1.0/getting-started.
