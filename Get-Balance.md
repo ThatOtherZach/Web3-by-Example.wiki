@@ -12,8 +12,6 @@ web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-
 
 First we grab the Web3 module, this is required to run anything that's from the web3 library. Then we show Web3 where to look for a connection to Ethereum. You will need to swap the placeholder text with your API token before running this.
 
----
-
 ```javascript
 console.log('Getting Ethereum address info.....');
 
@@ -25,8 +23,6 @@ console.log('Address:', addr);
 Now the first ```console.log``` isn't really necessary, but it looks nice in the console. Following that we define a variable ```addr``` as the Ethereum address. Now you don't need to do this, but should it makes the code later on a little easier to read.
 
 Plus I was told it was good practice to write easily editable code, and while this isn't exactly a trading engine, it makes life easier for noobs like myself. Following that we just write the address in the console with the text "Address" beside it. Again not required, but it makes it look pretty.
-
----
 
 ```javascript
 web3.eth.getBalance(addr, function (error, result) {
