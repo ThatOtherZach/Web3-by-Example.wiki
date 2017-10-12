@@ -13,7 +13,7 @@ var Web3 = require('web3');
 web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-API-TOKEN-HERE'));
 ```
 
-*WARNING!* This is currently set to the main net, to use a test net you'll need to change the URL to a supported test net. Consult your Infura account for that URL and token.
+**WARNING!** This is currently set to the main net, to use a test net you'll need to change the URL to a supported test net. Consult your Infura account for that URL and token.
 
 Please read the [Basic Required Setup](https://github.com/TXTCLASS/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
 
@@ -41,7 +41,7 @@ var txData = web3.utils.asciiToHex('oh hai mark');
 
 Next we're going to define the value of the transaction. In this case we are converting 0.1 Ether to Wei and then turning that number into a hex value, we have to do this to all values we use when we create transactions. the ```txData``` is optional and most normal people just put "0x" which is nothing... but who wants to be normal? For this script I converted the string "oh hai mark" to hex.
 
-**Note:** Adding extra data value may sound like a fun idea but you do pay for it in gas (cost to process your transaction). So while it may seem like fun, if you're not playing with real ether you should just leave this as "0x" unless otherwise needed.
+**Note:** Adding extra data may sound like a fun idea but you do pay for it in gas (cost to process your transaction). So while it may seem like fun, if you're not playing with real ether you should just leave this as "0x" unless otherwise needed.
 
 ```javascript
 var rawTx = {
