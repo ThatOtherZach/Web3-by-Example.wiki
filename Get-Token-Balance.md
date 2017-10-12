@@ -10,7 +10,7 @@ var Web3 = require('web3');
 web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-API-TOKEN-HERE'));
 ```
 
-First we grab the Web3 module, this is required to run anything that's from the web3 library. Then we show Web3 where to look for a connection to Ethereum. You will need to swap the placeholder text with your API token before running this.
+Please read the [Basic Required Setup](https://github.com/TXTCLASS/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
 
 ```javascript
 console.log('Getting contract tokens balance.....');
