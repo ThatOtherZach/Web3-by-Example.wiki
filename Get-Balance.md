@@ -1,7 +1,7 @@
 # Get Balance
 A simple script that defines an address, gets the balance of it and then converts it to Ether before showing the result in the console.
 
-For this example we're going to use [the script located here](https://github.com/TXTCLASS/Web3byExample/blob/master/scripts/GetBalance.js).
+For this example we're going to use [the script located here](https://github.com/TXTCLASS/Web3byExample/blob/master/scripts/getBalance.js).
 
 ## Whats Happening Here? 
 ```javascript
