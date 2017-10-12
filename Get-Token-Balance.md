@@ -22,7 +22,9 @@ console.log("Address: " + addr);
 var contractAddr = ('TOKEN-CONTRACT-ADDRESS');
 ```
 
-The ```console.log``` at the top isn't necessary, but it looks pretty. Then we define ```addr``` as the address with some tokens, and log it in the console. Then we define the contract address as ```contractAddr```, this is the contract that created those tokens. So for example, if your friend Bob created "Bob Tokens" and he sent you some, you would need the address of his token contract. Bob would have to either have to tell you this or list it publically on website.
+The ```console.log``` at the top isn't necessary, but it looks pretty. Then we define ```addr``` as the address with some tokens, and log it in the console. Then we define the contract address as ```contractAddr```, this is the contract that created those tokens.
+
+So for example, if your friend Bob created "Bob Tokens" and he sent you some, you would need the address of his token contract. Bob would have to either have to tell you this or list it publically on website.
 
 You can easily find the token contract address on a blockchain explorer like [Etherscan.io](https://etherscan.io/tokens). You can also use [this handy json file](https://github.com/kvhnuke/etherwallet/blob/v3.10.4.3/app/scripts/tokens/ethTokens.json) from MyEtherWallet's github repo which has all of them nicely organized in an array. 
 
