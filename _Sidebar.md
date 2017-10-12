@@ -1,4 +1,3 @@
 ### Scripts
-Get Balance
-
+Get Balance  
 Get Transaction
