@@ -64,7 +64,7 @@ Understandably gas price, limit and GWei are pretty confusing. Thankfully there 
 
 - Gas Price and Network stats: http://ethgasstation.info/
 - Ether, Wei, GWei Calculator: https://etherconverter.online/
-- Medium blog post explaining all of this
+- Medium blog post explaining all of this: https://hackernoon.com/ether-purchase-power-df40a38c5a2f
 
 **Note:** On Ethereum you only pay for the gas you used. When I tested this transaction the total cost was 21748 GWei. Fees on ethereum are calculated by gas price times gas used so my transaction here cost 0.00478456 Ether, or about $1.45 USD at current rates. Remember before when I said extra data will cost you? Well there you go, if I sent this transaction on the main network I would have spent $1.45 to say "oh hai mark" in a transaction... Worth it.  
 
