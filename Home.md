@@ -17,4 +17,4 @@ I'm going to assume you know at least the basics of what Ethereum is and what te
 
 To execute you simply use the console in run ```node example-script.js``` and the results will be printed in the console.
 
-In addition each script has a markdown file with the same name. In there you'll find an explanation of what's happening, this was done for the really noobish among us (myself included) can see what exactly is happening.
+In addition each script has a github repo wiki page here. In there you'll find an explanation of what's happening, this was done so the really noobish among us (myself included) can see what exactly is happening.
