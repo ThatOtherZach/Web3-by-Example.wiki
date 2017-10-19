@@ -2,7 +2,7 @@ A script that gets the token balance of an address using the address and the tok
 
 **Note:** This script will only get the tokens from the contract we specify, be sure your queried address has tokens from the contract you specify.
 
-For this example we're going to use [the script located here](https://github.com/ThatOtherZach/Web3byExample/blob/master/scripts/getTokenBal.js).
+For this example we're going to use [the script located here](https://github.com/ThatOtherZach/Web3-by-Example/blob/master/scripts/getTokenBal.js).
 
 ## Whats Happening Here?
 ```javascript
@@ -11,7 +11,7 @@ var Web3 = require('web3');
 web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-API-TOKEN-HERE'));
 ```
 
-Please read the [Basic Required Setup](https://github.com/ThatOtherZach/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
+Please read the [Basic Required Setup](https://github.com/ThatOtherZach/Web3-by-Example/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
 
 ```javascript
 console.log('Getting contract tokens balance.....');
@@ -69,4 +69,4 @@ Tokens Owned: X.xxxxxxxxxxxxxxxxxx
 ```
 
 ## Going Further
-Just like the [Get Balance](https://github.com/ThatOtherZach/Web3byExample/wiki/Get-Balance) script you could try to import the current fiat rate of the tokens and multiply them to get the value. Or you could really get into the weeds and try to execute other contract functions the same way! 
+Just like the [Get Balance](https://github.com/ThatOtherZach/Web3-by-Example/wiki/Get-Balance) script you could try to import the current fiat rate of the tokens and multiply them to get the value. Or you could really get into the weeds and try to execute other contract functions the same way! 
