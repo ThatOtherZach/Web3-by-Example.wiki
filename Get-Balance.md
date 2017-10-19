@@ -1,6 +1,6 @@
 A simple script that defines an address, gets the balance of it and then converts it to Ether before showing the result in the console.
 
-For this example we're going to use [the script located here](https://github.com/TXTCLASS/Web3byExample/blob/master/scripts/getBalance.js).
+For this example we're going to use [the script located here](https://github.com/ThatOtherZach/Web3byExample/blob/master/scripts/getBalance.js).
 
 ## Whats Happening Here? 
 ```javascript
@@ -9,7 +9,7 @@ var Web3 = require('web3');
 web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-API-TOKEN-HERE'));
 ```
 
-Please read the [Basic Required Setup](https://github.com/TXTCLASS/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
+Please read the [Basic Required Setup](https://github.com/ThatOtherZach/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
 
 ```javascript
 console.log('Getting Ethereum address info.....');
