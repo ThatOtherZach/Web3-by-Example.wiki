@@ -4,7 +4,7 @@ A script that will sign and broadcast an ethereum transaction to the network, th
 
 This script is basically amature hour on my part, [ethereumjs-tx](https://github.com/ethereumjs/ethereumjs-tx) does have a better way of doing this so if you are a proper developer that's where you want to go. I wrote this up not so much as a teaching opportunity, but more so of an "here's what I did and it seemed to work". It's a learning experience.
 
-For this example we're going to use [the script located here](https://github.com/ThatOtherZach/Web3byExample/blob/master/scripts/ethTransaction.js).
+For this example we're going to use [the script located here](https://github.com/ThatOtherZach/Web3-by-Example/blob/master/scripts/ethTransaction.js).
 
 ## Whats Happening Here?
 ```javascript
@@ -15,7 +15,7 @@ web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-
 
 **WARNING!** This is currently set to the main net, to use a test net you'll need to change the URL to a supported test net. Consult your Infura account for that URL and token.
 
-Please read the [Basic Required Setup](https://github.com/ThatOtherZach/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
+Please read the [Basic Required Setup](https://github.com/ThatOtherZach/Web3-by-Example/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
 
 ```javascript
 var Tx = require('ethereumjs-tx');
