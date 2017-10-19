@@ -9,7 +9,7 @@ var Web3 = require('web3');
 web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-API-TOKEN-HERE'));
 ```
 
-Please read the [Basic Required Setup](https://github.com/TXTCLASS/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
+Please read the [Basic Required Setup](https://github.com/ThatOtherZach/Web3byExample/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
 
 ```javascript
 console.log('Getting contract tokens balance.....');
@@ -67,4 +67,4 @@ Tokens Owned: X.xxxxxxxxxxxxxxxxxx
 ```
 
 ## Going Further
-Just like the [Get Balance](https://github.com/TXTCLASS/Web3byExample/wiki/Get-Balance) script you could try to import the current fiat rate of the tokens and multiply them to get the value. Or you could really get into the weeds and try to execute other contract functions the same way! 
+Just like the [Get Balance](https://github.com/ThatOtherZach/Web3byExample/wiki/Get-Balance) script you could try to import the current fiat rate of the tokens and multiply them to get the value. Or you could really get into the weeds and try to execute other contract functions the same way! 
