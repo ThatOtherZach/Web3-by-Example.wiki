@@ -8,7 +8,7 @@ I used a Ubuntu server to test these, you will need either a similiar setup or y
 
 - [Node.js (8.7.0 or later)](https://nodejs.org/en/)
 - [Web3 Module (1.0.0)](https://github.com/ethereum/web3.js/)
-- [ethereumjs-tx (1.3.3)](https://github.com/ethereumjs/ethereumjs-tx), required for [Send Ether Transaction](https://github.com/ThatOtherZach/Web3byExample/wiki/Send-Ether-Transaction)
+- [ethereumjs-tx (1.3.3)](https://github.com/ethereumjs/ethereumjs-tx), required for [Send Ether Transaction](https://github.com/ThatOtherZach/Web3-by-Example/wiki/Send-Ether-Transaction)
 - [Geth (1.7.1 or later)](https://github.com/ethereum/go-ethereum/wiki/geth) *OPTIONAL* 
 
 It is also a fantastic idea to have the Web3 documentation open so you can get more information on functions and other things that may be useful; you can find that here: http://web3js.readthedocs.io/en/1.0/getting-started.
