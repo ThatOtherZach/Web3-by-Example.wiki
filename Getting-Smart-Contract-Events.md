@@ -13,6 +13,16 @@ web3 = new Web3(new Web3.providers.HttpProvider('https://mainnet.infura.io/YOUR-
 
 Please read the [Basic Required Setup](https://github.com/ThatOtherZach/Web3-by-Example/wiki/Basic-Required-Setup) page for this first bit, you'll see it a lot.
 
+**HOWEVER!** Because we are going to use a Ropsten testnet smart contract (so you can actually play with the one I set up without paying transaction fees with real ether), the code above changes to look like this:
+  
+```javascript
+var Web3 = require('web3');
+
+web3 = new Web3(new Web3.providers.HttpProvider('https://ropsten.infura.io/YOUR-API-TOKEN-HERE'));
+```
+
+Not very different, but it does make a world of difference.
+
 ## The Smart Contract
 You will need a smart contract for this and one with some events pre-triggered. Thankfully, I have taken care of that for you. Here is the contract for the events we will be searching, it is on the Ropsten Testnet and you can find it at this address "0x38979119752B1891ae9B5cD6986285eA3190AE38" on [Etherscan.io](https://ropsten.etherscan.io/address/0x38979119752B1891ae9B5cD6986285eA3190AE38) or another Ropsten Ethereum blockchain explorer.
 
