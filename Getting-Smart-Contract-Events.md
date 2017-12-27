@@ -2,7 +2,7 @@ A script that returns some filtered events from an Ethereum smart contract. Your
 
 **Note:** Use at your own risk.
 
-For this example we're going to use [the script located here](https://github.com/ThatOtherZach/Web3-by-Example/blob/master/scripts/contract-event.js).
+For this example we're going to use [the script located here](https://github.com/ThatOtherZach/Web3-by-Example/blob/master/scripts/contract-events.js).
 
 ## Whats Happening Here?
 ```javascript
