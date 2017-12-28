@@ -1,4 +1,4 @@
-A script that returns some filtered events from an Ethereum smart contract. Your contract will have to require a solidity event and it will need to be triggered at least once before you run the script.
+A script that returns some filtered events from an Ethereum smart contract. Your contract will have a solidity event and it will need to be triggered at least once before you run the script.
 
 **Note:** Use at your own risk.
 
