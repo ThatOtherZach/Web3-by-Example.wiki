@@ -32,7 +32,7 @@ pragma solidity ^0.4.17;
 
 contract TestEvent {
     
-    // A true or flase statement we can modify.
+    // A statement we can modify.
     bytes32 greeting;
     
     // An event to trigger with values to index, an address and a string.
