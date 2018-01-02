@@ -37,7 +37,7 @@ EbolaContract.methods.FUNCTION().call().then(console.log);
 ```
 Now the fun part! We use `EbolaContract` combined with methods and a function. The function can be any one of the options in the ABI array we defined previously. Keep in mind this can only be a call-able function. If you swap `FUNCTION` out for one of the other functions in the comment and run the script you'll get a different result.
 
-Run the script from your console and you should get a response from the smart contract. I not going to spoil the surprise here ;)
+Run the script from your console and you should get a response from the smart contract. I'm not going to spoil the surprise here ;)
 
 ## Going Further
 Try calling all the functions on that contract and see what happens! Then try using it on another contract with call-able functions. If you're feeling really ambitious, try writing up your own smart contract, deploying it, and then running this script to interact with it! 
