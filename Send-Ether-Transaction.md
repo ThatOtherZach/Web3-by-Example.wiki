@@ -47,7 +47,7 @@ Next we're going to define the value of the transaction. In this case we are con
 var rawTx = {
   nonce: '0x0', 
   gasPrice: '0x14f46b0400', // 90 GWei
-  gasLimit: '0x55f0', // 22000 GWei
+  gasLimit: '0x55f0', // 22000 Wei
   to: receivingAddr,
   value: txValue,
   data: txData 
