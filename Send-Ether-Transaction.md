@@ -87,7 +87,7 @@ console.log(serializedTx.toString('hex'));
 web3.eth.sendSignedTransaction('0x' + serializedTx.toString('hex')).on('receipt', console.log);
 ``` 
 
-The final part of this is rather simple. First we bundle up the ```rawTx``` and then sign it with the private key ```tx.sign(privateKey)```. Then we sterilize it, and log the resulting hex to the console. Then, at last we send the transaction with ```eth.sendSignedTransaction``` and log the receipt which we can use to look it up on Etherscan.io if you so desire.
+The final part of this is rather simple. First we bundle up the ```rawTx``` and then sign it with the private key ```tx.sign(privateKey)```. Then we serialize it, and log the resulting hex to the console. Then, at last we send the transaction with ```eth.sendSignedTransaction``` and log the receipt which we can use to look it up on Etherscan.io if you so desire.
 
 Now for some reason I had to tack on a "0x" before sending that, I don't know why but it worked. If your fails to send try pasting the hex into [Etherscan's transaction broadcasting tool](https://etherscan.io/pushTx) (be sure to select the right network first!), it will tell you more clearly what is wrong with your transaction.
 
